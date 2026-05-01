@@ -1,0 +1,120 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400; /* Regular weight */
+}
+.navbar{
+    background-color: #fd6569;
+    padding: 10px;
+
+}
+.container{
+    padding: 10px;
+
+}
+.book-container{
+    padding: 15px;
+    width: 25%;
+    background-color: black;
+    border-radius: 30px;
+    color: white;
+    margin: 20px;
+    display: inline-block;
+    vertical-align: top;
+
+}
+.book-container h2{
+    color: #fd6569;
+}
+.book-container button{
+    background-color: #fd6569;
+    color: black;
+    border-radius: 30px;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+     cursor: pointer;
+
+}
+.add-button{
+    background-color: #fd6569;
+    color: black;
+    border-radius: 100%;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 40px;
+    border: none;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+     cursor: pointer;
+}
+.popup-overlay{
+    background-color: black;
+    opacity: 0.8;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: -100%;
+    left: 0;
+    z-index: 1;
+    transition: 2s;
+    
+}
+.popup-box{
+    background-color: #fd6569;
+    width: 40%;
+    padding: 40px;
+    border-radius: 30px;
+    position: absolute;
+    top: -50%;
+    left: 27%;
+    z-index: 2;
+    transition: 2s;
+
+}
+.popup-box input{
+    background:transparent;
+    width: 100%;
+    border: none;
+    margin: 5px;
+    padding: 5px;
+    font-size: 20px;
+    border-bottom: solid black 2px;
+    
+
+}
+.popup-box textarea{
+    background:transparent;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    font-size: 20px;
+    border: solid black 2px;
+
+}
+.popup-box ::placeholder{
+    color: black;
+}
+.popup-box button{
+    background-color: black;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: none;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 8px;
+    border-radius: 20px;
+    cursor: pointer;
+
+}
+.popup-box :focus{
+    outline: none;
+}
